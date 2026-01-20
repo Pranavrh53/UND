@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Guessing Game</title>
+<style>
+body{background:black;color:white;text-align:center;font-family:Arial;padding-top:50px}
+button{padding:10px 20px;margin:10px;font-size:18px;border-radius:8px;border:none}
+#r{color:#00ff99;font-size:28px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<h1>Guess who’s not wearing underwear 🤫</h1>
+
+<button onclick="ans()">1. KV</button>
+<button onclick="ans()">2. KP</button>
+<button onclick="ans()">3. Tarun</button>
+<button onclick="ans()">4. RH</button>
+
+<div id="r"></div>
+
+<script>
+function ans(){
+ document.getElementById("r").innerHTML="Correct Answer: KV 😎";
+}
+</script>
+
+</body>
+</html>
